@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import axios from "axios";
 
-const API_URL = "http://localhost:5001/api/profile";
+const API_URL = "https://codefolio-backend-8fut.onrender.com/api/profile";
 
 const emptyForm = {
   title: "",
